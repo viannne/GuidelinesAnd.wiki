@@ -1,0 +1,1 @@
+Al iniciar un nuevo proyecto en android se deben tener en cuenta las siguientes consideraciones
